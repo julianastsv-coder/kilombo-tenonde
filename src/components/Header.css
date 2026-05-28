@@ -1,0 +1,91 @@
+/* ================= NAVBAR ================= */
+
+.navbar {
+  width: 100%;
+  height: 55px;
+  background-color: #f5f1ea;
+  border-bottom: 1px solid #d8d2c8;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 24px;
+}
+
+.navbar-list {
+  display: flex;
+  gap: 48px;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+
+  font-size: 18px;
+}
+
+.navbar-list a {
+  text-decoration: none;
+  color: #3b2a1f;
+}
+
+.navbar-title {
+  color: #e6dfd5;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ================= LINHA ================= */
+
+.brown-line {
+  width: 100%;
+  height: 20px;
+  background-color: #4a1807;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding-top: 32px;
+}
+
+.hero-title {
+  color: white;
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.hero-logo {
+  width: 320px;
+}
