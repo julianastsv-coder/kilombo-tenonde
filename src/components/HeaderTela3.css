@@ -1,0 +1,52 @@
+.header-tela3 {
+  width: 100%;
+  background-color: #d6b89a;
+}
+
+.header3-navbar {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  background-color: #f5f1ea;
+}
+
+.header3-menu {
+  display: flex;
+  gap: 64px;
+  list-style: none;
+  color: #2f241d;
+  font-size: 18px;
+}
+
+.header3-menu a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header3-line {
+  width: 100%;
+  height: 28px;
+  background-color: #4a1807;
+}
+
+.header3-hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.header3-background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header3-logo {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  width: 420px;
+}

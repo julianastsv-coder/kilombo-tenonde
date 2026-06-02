@@ -1,0 +1,32 @@
+.mini-gallery-section {
+  width: 100%;
+
+  background-color: #f5f1ea;
+
+  padding: 40px 0;
+}
+
+/* GRID */
+
+.mini-gallery-grid {
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 0;
+
+  padding: 0 32px;
+}
+
+/* IMAGENS */
+
+.mini-gallery-image {
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+}
