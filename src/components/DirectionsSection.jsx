@@ -44,8 +44,8 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/barco.png"
-                alt="Barco"
+                src="/images/ferry.jpg"
+                alt="Ferry"
                 className="directions-image"
               />
 
@@ -68,7 +68,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/onibus.png"
+                src="/images/onibus1.jpg"
                 alt="Ônibus"
                 className="directions-image"
               />
@@ -92,7 +92,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/mapa1.png"
+                src="/images/maps.png"
                 alt="Mapa"
                 className="directions-image"
               />
@@ -137,7 +137,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/onibus2.png"
+                src="/images/onibus2.jpg"
                 alt="Ônibus"
                 className="directions-image"
               />
@@ -161,7 +161,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/kombi.png"
+                src="/images/kombi.jpg"
                 alt="Kombi"
                 className="directions-image"
               />
@@ -184,7 +184,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/taxi.png"
+                src="/images/taxi.webp"
                 alt="Táxi"
                 className="directions-image"
               />
@@ -208,7 +208,7 @@ export default function DirectionsSection() {
             <div className="directions-item">
 
               <img
-                src="/images/mapa2.png"
+                src="/images/maps.png"
                 alt="Mapa"
                 className="directions-image"
               />

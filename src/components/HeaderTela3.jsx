@@ -42,7 +42,7 @@ export default function HeaderTela3() {
 
         {/* IMAGEM DE FUNDO */}
         <img
-          src="/images/banner3.png"
+          src="/images/banner01.png"
           alt="Background"
           className="header3-background"
         />

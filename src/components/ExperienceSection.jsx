@@ -28,7 +28,7 @@ export default function ExperienceSection() {
           </p>
 
           <img
-            src="/images/experiencia1.png"
+            src="/images/t2-img1.png"
             alt="Voluntariado"
             className="experience-image"
           />
@@ -52,7 +52,7 @@ export default function ExperienceSection() {
           </p>
 
           <img
-            src="/images/experiencia2.png"
+            src="/images/t2-img2.png"
             alt="Capoeira"
             className="experience-image"
           />
@@ -74,7 +74,7 @@ export default function ExperienceSection() {
           </p>
 
           <img
-            src="/images/experiencia3.png"
+            src="/images/t2-img3.jpeg"
             alt="Cosmoangola"
             className="experience-image"
           />

@@ -1,15 +1,18 @@
 .stats-section {
   width: 100%;
-  background-color: #0d4b12;
+  background-color: #0d6815;
   padding: 48px 0;
 }
 
 .stats-container {
   max-width: 1400px;
   margin: 0 auto;
+  
 
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
 
   text-align: center;
   color: #f5f1ea;
@@ -22,15 +25,21 @@
 }
 
 .stats-number {
+  font-family: 'IM Fell English SC', serif;
+
   font-size: 72px;
-  font-weight: bold;
+  font-weight: normal;
   line-height: 1;
+
   margin: 0;
 }
 
 .stats-text {
-  margin-top: 16px;
-  font-size: 30px;
+  font-family: 'Montserrat', sans-serif;
+
+  margin-top: 20px;
+
+  font-size: 28px;
   line-height: 1.2;
 }
 

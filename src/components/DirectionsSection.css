@@ -4,31 +4,43 @@
   padding: 80px 0;
 }
 
+/* TÍTULO */
+
 .directions-title {
   text-align: center;
-  font-size: 72px;
+  font-size: 48px;
+  font-family: "Merriweather", serif;
+  font-weight: 700;
   color: #2f241d;
   margin-bottom: 40px;
 }
 
+/* SUBTÍTULO */
+
 .directions-subtitle {
   text-align: center;
-  margin-bottom: 64px;
+  margin-bottom: 44px;
 }
 
 .directions-subtitle-title {
   text-transform: uppercase;
-  font-size: 42px;
+  font-size: 26px;
   line-height: 1.2;
+  font-family: "IM Fell English SC", serif;
+  font-weight: 400;
   color: #2f241d;
 }
 
 .directions-subtitle-text {
   text-transform: uppercase;
-  font-size: 36px;
+  font-size: 28px;
   line-height: 1.2;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
   color: #2f241d;
 }
+
+/* GRID */
 
 .directions-grid {
   max-width: 1500px;
@@ -39,11 +51,15 @@
   padding: 0 32px;
 }
 
+/* COLUNA */
+
 .directions-column {
   background-color: #ebe4e2;
   padding: 40px;
   position: relative;
 }
+
+/* CAIXA TÍTULO */
 
 .directions-box-title {
   position: absolute;
@@ -51,41 +67,76 @@
   left: 50%;
   transform: translate(-50%, -50%);
   background-color: #4a1807;
-  padding: 12px 40px;
+  padding: 10px 24px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: white;
+  font-size: 26px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .directions-box-title h3 {
-  color: white;
-  text-transform: uppercase;
-  font-size: 36px;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  white-space: nowrap;
 }
 
+/* ITENS */
+
 .directions-items {
-  margin-top: 40px;
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 44px;
 }
+
+/* ITEM */
 
 .directions-item {
   display: flex;
-  gap: 24px;
+  gap: 28px;
+  align-items: flex-start;
 }
+
+/* IMAGEM */
 
 .directions-image {
-  width: 140px;
-  height: 100px;
+  width: 120px;
+  height: 120px;
   object-fit: cover;
+  flex-shrink: 0;
 }
+
+/* CONTEÚDO TEXTO */
+
+.directions-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* TÍTULO ITEM */
 
 .directions-item-title {
-  font-size: 28px;
-  font-weight: bold;
-  margin-bottom: 8px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin: 0;
+  color: #2f241d;
 }
 
+/* TEXTO */
+
 .directions-item-text {
-  font-size: 20px;
-  line-height: 1.3;
+  font-size: 17px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
   color: #2f241d;
+  text-align: justify;
+  margin: 0;
 }

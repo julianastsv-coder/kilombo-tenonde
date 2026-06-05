@@ -16,7 +16,7 @@ export default function ProductsSection() {
         <div className="product-card">
 
           <img
-            src="/images/produto1.png"
+            src="/images/t2-produto1.jpeg"
             alt="Produto 01"
             className="product-image"
           />
@@ -54,7 +54,7 @@ export default function ProductsSection() {
         <div className="product-card">
 
           <img
-            src="/images/produto2.png"
+            src="/images/t2-produto2.jpeg"
             alt="Produto 02"
             className="product-image"
           />
@@ -92,7 +92,7 @@ export default function ProductsSection() {
         <div className="product-card">
 
           <img
-            src="/images/produto3.png"
+            src="/images/t2-produto3.jpeg"
             alt="Produto 03"
             className="product-image"
           />
@@ -130,7 +130,7 @@ export default function ProductsSection() {
         <div className="product-card">
 
           <img
-            src="/images/produto4.png"
+            src="/images/t2-produto4.jpeg"
             alt="Produto 04"
             className="product-image"
           />

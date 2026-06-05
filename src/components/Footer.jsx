@@ -8,7 +8,7 @@ export default function Footer() {
       <section className="footer-banner">
 
         <img
-          src="/images/footer-bg.png"
+          src="/images/footer.jpg"
           alt="Kilombo"
           className="footer-banner-image"
         />
@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="footer-banner-overlay">
           <div className="footer-banner-box">
             <h2 className="footer-banner-title">
-              Kilombo Tenondé espera por você!
+              O Kilombo Tenondé espera por você!
             </h2>
           </div>
         </div>
@@ -44,25 +44,25 @@ export default function Footer() {
             <div className="footer-icons">
 
               <img
-                src="/images/instagram.png"
+                src="/images/t3-instagram.svg"
                 alt="Instagram"
                 className="footer-icon"
               />
 
               <img
-                src="/images/whatsapp.png"
+                src="/images/t3-whatsapp.svg"
                 alt="WhatsApp"
                 className="footer-icon"
               />
 
               <img
-                src="/images/email.png"
+                src="/images/t3-email.svg"
                 alt="E-mail"
                 className="footer-icon"
               />
 
               <img
-                src="/images/location.png"
+                src="/images/t3-local.svg"
                 alt="Localização"
                 className="footer-icon"
               />

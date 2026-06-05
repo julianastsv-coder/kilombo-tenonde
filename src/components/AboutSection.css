@@ -6,23 +6,27 @@
 .about-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 64px 32px;
+  padding: 84px 92px;
   text-align: center;
 }
 
 .about-title {
-  font-size: 64px;
+  font-family: 'Merriweather', serif;
+  font-size: 48px;
   color: #2f241d;
   margin-bottom: 48px;
 }
 
 .about-text {
+  font-family: 'Inter', sans-serif;
+
   max-width: 1100px;
   margin: 0 auto;
 
   color: #3b312b;
-  font-size: 32px;
+  font-size: 24px;
   line-height: 1.6;
+  text-align: justify;
 }
 
 .about-text p {

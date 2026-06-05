@@ -24,7 +24,7 @@ export default function ReservationSection() {
           <div className="reservation-image-wrapper">
 
             <img
-              src="/images/reserva1.png"
+              src="/images/t2-Reservas.png"
               alt="Acomodação 01"
               className="reservation-image"
             />
@@ -60,15 +60,13 @@ export default function ReservationSection() {
           </div>
         </div>
 
-
-
         {/* CARD 02 */}
         <div className="reservation-card">
 
           <div className="reservation-image-wrapper">
 
             <img
-              src="/images/reserva2.png"
+              src="/images/t2-Reservas.png"
               alt="Acomodação 02"
               className="reservation-image"
             />
@@ -104,15 +102,13 @@ export default function ReservationSection() {
           </div>
         </div>
 
-
-
         {/* CARD 03 */}
         <div className="reservation-card">
 
           <div className="reservation-image-wrapper">
 
             <img
-              src="/images/reserva3.png"
+              src="/images/t2-Reservas.png"
               alt="Acomodação 03"
               className="reservation-image"
             />
@@ -148,15 +144,13 @@ export default function ReservationSection() {
           </div>
         </div>
 
-
-
         {/* CARD 04 */}
         <div className="reservation-card">
 
           <div className="reservation-image-wrapper">
 
             <img
-              src="/images/reserva4.png"
+              src="/images/t2-Reservas.png"
               alt="Acomodação 04"
               className="reservation-image"
             />

@@ -35,6 +35,7 @@
   font-weight: 600;
 }
 
+
 /* ================= LINHA ================= */
 
 .brown-line {
@@ -42,6 +43,7 @@
   height: 20px;
   background-color: #4a1807;
 }
+
 
 /* ================= HERO ================= */
 
@@ -69,23 +71,33 @@
   background: rgba(0, 0, 0, 0.1);
 }
 
+
+/* ================= CONTEÚDO ================= */
+
 .hero-content {
   position: relative;
   z-index: 2;
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  width: 100%;
+  height: 100%;
 
-  padding-top: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
+
+
+/* ================= LOGO CENTRAL ================= */
+
+.hero-logo-home {
+  width: 320px;
+}
+
+
+/* ================= TÍTULO ================= */
 
 .hero-title {
   color: white;
   font-size: 64px;
   margin-bottom: 24px;
-}
-
-.hero-logo {
-  width: 320px;
 }

@@ -44,19 +44,19 @@ export default function AboutSection() {
       <div className="about-images">
 
         <img
-          src="/images/img1.png"
+          src="/images/ft1-tela01.jpeg"
           alt="Imagem 1"
           className="about-image"
         />
 
         <img
-          src="/images/img2.png"
+          src="/images/ft2-tela01.jpeg"
           alt="Imagem 2"
           className="about-image"
         />
 
         <img
-          src="/images/img3.png"
+          src="/images/ft3-tela01.jpeg"
           alt="Imagem 3"
           className="about-image"
         />

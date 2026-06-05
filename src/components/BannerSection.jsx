@@ -8,7 +8,7 @@ export default function BannerSection() {
 
         {/* IMAGEM */}
         <img
-          src="/images/banner-kilombo.png"
+          src="/images/banner.jpeg"
           alt="Kilombo Tenondé"
           className="banner-image"
         />

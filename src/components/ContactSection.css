@@ -4,71 +4,101 @@
   padding: 80px 0;
 }
 
+/* TÍTULO */
+
 .contact-title {
   text-align: center;
-  font-size: 72px;
+  font-size: 48px;
+  font-family: "Merriweather", serif;
   color: #2f241d;
-  margin-bottom: 80px;
+  margin-bottom: 60px;
 }
+
+/* FORM */
 
 .contact-form {
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 32px;
+  padding-left: 32px;
+  padding-right: 160px;
+  text-align: left;
 }
+
+/* SUBTÍTULO */
 
 .contact-subtitle {
-  font-size: 52px;
+  font-size: 32px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
   color: #2f241d;
-  margin-bottom: 56px;
+  margin-bottom: 48px;
 }
 
+/* CAMPOS */
+
 .contact-field {
-  margin-bottom: 40px;
+  margin-bottom: 36px;
 }
+
+/* LABEL */
 
 .contact-label {
   display: block;
-  font-size: 22px;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
   color: #2f241d;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
+
+/* INPUT / SELECT */
 
 .contact-input,
 .contact-select {
   width: 100%;
-  height: 80px;
-  padding: 0 40px;
+  height: 64px;
+  padding: 0 24px;
   background-color: white;
-  font-size: 24px;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
   border-radius: 8px;
   outline: none;
   border: 1px solid #ddd;
-  color: #777;
+  color: #2f241d;
 }
 
-.contact-input::placeholder,
-.contact-textarea::placeholder {
-  color: #b8b8d0;
-}
+/* TEXTAREA */
 
 .contact-textarea {
   width: 100%;
-  height: 260px;
-  padding: 40px;
+  height: 220px;
+  padding: 24px;
   background-color: white;
-  font-size: 24px;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
   border-radius: 8px;
   outline: none;
   border: 1px solid #ddd;
   resize: none;
+  color: #2f241d;
 }
 
+/* PLACEHOLDER */
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: #a8a8a8;
+}
+
+/* BOTÃO */
+
 .contact-button {
+  display: block;
+  margin: 0 auto;
   background-color: #4a1807;
   color: white;
-  padding: 20px 56px;
-  font-size: 24px;
+  padding: 18px 48px;
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
   border-radius: 8px;
   border: none;
   cursor: pointer;

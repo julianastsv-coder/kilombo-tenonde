@@ -1,4 +1,4 @@
-import "./Header.css";
+import "./HeaderTela2.css";
 
 export default function Header() {
   return (
@@ -31,7 +31,7 @@ export default function Header() {
 
         {/* IMAGEM DE FUNDO */}
         <img
-          src="/images/banner2.png"
+          src="/images/banner01.png"
           alt="Background"
           className="hero-background"
         />

@@ -12,7 +12,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-sustentabilidade.png"
+            src="/images/icone01-tela01.png"
             alt="Sustentabilidade"
             className="value-icon"
           />
@@ -30,7 +30,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-comunidade.png"
+            src="/images/icone02-tela01.png"
             alt="Comunidade"
             className="value-icon"
           />
@@ -48,7 +48,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-educacao.png"
+            src="/images/icone03-tela01.png"
             alt="Educação"
             className="value-icon"
           />
@@ -66,7 +66,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-cultura.png"
+            src="/images/icone04-tela01.png"
             alt="Cultura"
             className="value-icon"
           />
@@ -84,7 +84,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-justica.png"
+            src="/images/icone06-tela01.png"
             alt="Justiça Social"
             className="value-icon"
           />
@@ -101,7 +101,7 @@ export default function ValuesSection() {
 
         <div className="value-card">
           <img
-            src="/images/icon-conexao.png"
+            src="/images/icone05-tela01.png"
             alt="Conexão"
             className="value-icon"
           />

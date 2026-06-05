@@ -2,106 +2,184 @@
   width: 100%;
   background-color: #f5f1ea;
   border-top: 4px solid #4a1807;
-  padding: 96px 0;
+  padding: 120px 0;
 }
 
 .blog-container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 60px;
 }
+
+/* ================= TÍTULO PRINCIPAL ================= */
 
 .blog-title {
-  font-size: 72px;
+  font-family: "Merriweather", serif;
+  font-size: 48px;
+  text-align: center;
   color: #2f241d;
-  margin-bottom: 96px;
+  margin-bottom: 120px;
 }
 
-.blog-block {
-  border-left: 1px solid #d9d9d9;
-  padding-left: 32px;
-  margin-bottom: 128px;
-}
+/* ================= FAIXA DE DESTAQUE ================= */
 
-.blog-heading {
-  font-size: 64px;
-  text-transform: uppercase;
-  color: #111111;
-  line-height: 1;
+.blog-heading-wrapper {
+  width: 100%;
+  background: linear-gradient(90deg, #e8dfd2, #f5f1ea, #e8dfd2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  padding: 10px 0;
   margin-bottom: 24px;
 }
 
-.blog-date {
-  font-size: 30px;
-  color: #2f241d;
-  margin-bottom: 48px;
-}
-
-.blog-description {
-  max-width: 1200px;
-  font-size: 34px;
-  line-height: 1.5;
-  color: #2f241d;
-  margin-bottom: 40px;
-}
-
-.blog-list {
-  padding-left: 40px;
-  margin-bottom: 40px;
-}
-
-.blog-list li {
-  font-size: 30px;
-  line-height: 1.5;
-  color: #2f241d;
-}
-
-.blog-registration {
-  font-size: 28px;
-  color: #2f241d;
+.blog-heading {
+  font-family: "IM Fell English SC", serif;
+  font-size: 42px;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: 1px;
 }
 
 .blog-heading-secondary {
-  font-size: 58px;
+  font-family: "IM Fell English SC", serif;
+  font-size: 42px;
+  text-align: center;
   text-transform: uppercase;
   color: #111111;
-  line-height: 1;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* ================= BLOCO ================= */
+
+.blog-block {
+  border-left: 1px solid #d9d9d9;
+  padding-left: 40px;
+  margin-bottom: 140px;
+}
+
+/* ================= DATA ================= */
+
+.blog-date {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  color: #2f241d;
+  text-align: center;
+  margin-bottom: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.blog-date-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blog-date-item svg {
+  width: 18px;
+  height: 18px;
+}
+
+.blog-separator {
+  opacity: 0.5;
+}
+
+/* ================= SUBTÍTULOS ================= */
+
+.blog-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  color: #2f241d;
+  line-height: 1.5;
+  text-align: center;
   margin-bottom: 32px;
 }
 
-.blog-subtitle {
-  font-size: 34px;
+/* ================= TEXTOS ================= */
+
+.blog-description {
+  max-width: 1200px;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  line-height: 1.7;
+  text-align: justify;
   color: #2f241d;
-  margin-bottom: 32px;
+  margin-bottom: 40px;
 }
 
 .blog-description-secondary {
   max-width: 1200px;
-  font-size: 32px;
-  line-height: 1.5;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  line-height: 1.7;
+  text-align: justify;
   color: #2f241d;
   margin-bottom: 56px;
 }
 
+/* ================= LISTA ================= */
+
+.blog-list {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.blog-list li {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #2f241d;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+/* ================= INSCRIÇÃO ================= */
+
+.blog-registration {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  color: #2f241d;
+
+  text-align: left;
+  font-weight: 600;
+
+  padding: 12px 16px;
+
+  border-left: 4px solid #4a1807;
+
+  background: rgba(0, 0, 0, 0.03);
+
+  display: block;
+  width: fit-content;
+}
+
+/* ================= BOTÃO ================= */
+
 .blog-button {
   background-color: #d9d9d9;
   color: #24403a;
-
-  font-size: 30px;
-
-  padding: 20px 40px;
-
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  padding: 18px 40px;
   border: none;
   border-radius: 10px;
-
   cursor: pointer;
-
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .blog-button:hover {
   opacity: 0.9;
 }
+
+/* ================= RESPONSIVO ================= */
 
 @media (max-width: 768px) {
   .blog-title {

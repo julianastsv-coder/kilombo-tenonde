@@ -17,10 +17,6 @@ export default function Header() {
           <li>
             <a href="#onde-estamos">Onde estamos</a>
           </li>
-
-          <li className="navbar-title">
-            Kilombo Tenondé
-          </li>
         </ul>
       </nav>
 
@@ -31,8 +27,8 @@ export default function Header() {
       <section className="hero">
 
         <img
-          src="/images/banner.png"
-          alt="Background"
+          src="/images/banner01.png"
+          alt=""
           className="hero-background"
         />
 
@@ -40,14 +36,10 @@ export default function Header() {
 
         <div className="hero-content">
 
-          <h1 className="hero-title">
-            Kilombo Tenondé
-          </h1>
-
           <img
             src="/images/logo.png"
             alt="Logo Kilombo"
-            className="hero-logo"
+            className="hero-logo-home"
           />
 
         </div>
